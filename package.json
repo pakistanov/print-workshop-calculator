@@ -1,0 +1,9 @@
+{
+  "name": "print-workshop-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Консольный калькулятор заказов мастерской рекламной продукции на TypeScript",
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}
